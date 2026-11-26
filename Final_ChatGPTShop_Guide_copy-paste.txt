@@ -1,0 +1,35 @@
+SAFE GUIDE: let ChatGPT shop for you and stay in control (checked 2026-11-26 against OpenAI's own pages:
+openai.com/index/introducing-chatgpt-wallet and help.openai.com/en/articles/20001654)
+
+WHAT IT IS
+ChatGPT Wallet (announced 13 Nov 2026): you tell ChatGPT what you need ("I need good shoes, around Rs 5,000" is the reel's example),
+it can find options, fill your cart and take you to checkout. OpenAI says it may not complete checkout at every store.
+
+WHO CAN USE IT (at launch, US only)
+- ChatGPT Pro subscriber, rolling out gradually, 18 or older, living in the US
+- US-issued card + US billing address (American Express, Chase, Mastercard, Visa; some US debit cards, not Chase debit)
+- Virtual cards are not supported at launch
+Outside the US you can't use it yet. The reel says "US ONLY FOR NOW". The Rs 5,000 in the reel is an example.
+
+RULE 1: APPROVE EVERY PAYMENT
+Every purchase needs biometric verification (Face ID / Touch ID). Before approving read the merchant, items, total and selected
+card, and any shipping or recurring-payment terms. Approval is not the order: OpenAI says it does not confirm the merchant placed your
+order, so wait for the shop's own confirmation.
+
+RULE 2: CHECK THE RECEIPT
+Check the shop name and the total before you pay. Decline anything you don't recognise or trust the seller for. Check recurring-payment
+terms (merchants may store the payment and charge again). Each approval creates a record of the purchase; keep the shop's confirmation
+and compare it with your card statement.
+
+RULE 3: CAP YOUR SPENDING
+OpenAI describes no spending limit you can set in Wallet at launch; it says that "over time" you may be able to set spending limits,
+purchase categories or time periods. OUR TIP (not an OpenAI feature): use a card with a low credit limit or small balance for AI
+shopping and turn on your bank's purchase alerts. Put your budget in the prompt too, but the final yes is yours.
+
+BEFORE EVERY BUY
+[ ] I asked for exactly what I want, with a budget  [ ] I read the shop name and total  [ ] I approved it myself
+[ ] I waited for the shop's order confirmation  [ ] My card limit is my cap
+Never share your full card number, security code, password or verification codes in a support message.
+
+Not financial advice. We have not tested Wallet with a US card. Features and countries can change: read OpenAI's pages for the latest.
+Follow @ausofts7 for more.
