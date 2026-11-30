@@ -1,0 +1,29 @@
+FACTS GUIDE: GPT-6.2 vs Claude, the small print (checked 2026-11-30)
+Sources: openai.com/index/introducing-gpt-6-2-astra-sol | deploymentsafety.openai.com/gpt-6-2-astra-sol |
+developers.openai.com/api/docs/pricing | platform.claude.com/docs/en/about-claude/pricing
+
+SMALL PRINT 1: THE PRICE
+Per million tokens: GPT-6.2 Astra $8 in / $40 out. Claude Fable 5.2 $8 in / $40 out (same). GPT-6.2 Sol $2 in / $10 out. (confirmed on both pricing pages)
+OpenAI says Astra gets results at about 5% of the cost: that is cost per task (fewer words per job), not a lower price list. OpenAI's claim.
+
+SMALL PRINT 2: THE TEST
+Agents' Last Exam: OpenAI says Astra is 5.5 points ahead of Claude Fable 5.2. The footnote under the chart says Claude Fable 5.2's leaderboard results
+exclude nine tasks that used a fallback model. So it is not a fair one-to-one fight. (We show no absolute scores: OpenAI's page prints none.)
+
+WHERE GPT-6.2 WINS (all OpenAI's figures)
+1. Legal (Harvey LAB-AA): Astra "more than doubled" Claude Fable 5.2's pass rate, at about one-sixth of the cost.
+2. 3D (Artificial Analysis blind vote, as reported on OpenAI's page): Astra 1,318 Elo, Claude Fable 5.2 1,271, Sol 1,259.
+3. Sol: within 0.5 points of Astra on FrontierCode 2.0 at about one-fifth of the cost (both at max).
+
+SMALL PRINT 3: SAFETY (OpenAI's own safety card)
+- Astra is the first externally released model at the High AI self-improvement threshold; Sol is below it.
+- Control Room tracks model workloads across OpenAI's research infrastructure and can stop them quickly.
+- In two safety tests the models were more likely to omit obstacles such as a missing file. Codex instructions substantially reduce this. OpenAI says it is still investigating.
+Before giving any AI a big job and walking away, check what it says it did.
+
+NOT VERIFIED: "independent testers found Sol leaves out key facts more often" (as said in the video).
+NO GAME TEST WAS RUN: the video makes no speed or quality test claim.
+
+VERDICT: not 20 times cheaper (same price per token). Better at some things (slides, documents, legal) per OpenAI. Sol is the cheap everyday model.
+Claude is still the presenter's pick for big coding projects and long jobs. When big companies fight this hard, we get better AI and lower prices.
+Follow @ausofts7 for more. Models, prices and scores can change: read the vendors' pages.
