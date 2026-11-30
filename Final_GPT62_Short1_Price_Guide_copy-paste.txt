@@ -1,0 +1,14 @@
+PRICE GUIDE: GPT-6.2 vs Claude, 5% of the cost? Same price. (checked 2026-11-30)
+Sources: openai.com/index/introducing-gpt-6-2-astra-sol | deploymentsafety.openai.com/gpt-6-2-astra-sol | developers.openai.com/api/docs/pricing | platform.claude.com/docs/en/about-claude/pricing
+
+THE PRICE LIST (per million tokens, confirmed on both pricing pages)
+GPT-6.2 Astra: $8 in / $40 out. Claude Fable 5.2: $8 in / $40 out (same). GPT-6.2 Sol: $2 in / $10 out.
+
+WHERE THE 5% COMES FROM
+A task's bill = tokens used x price per token. The price per token is the same, so the 5% has to come from fewer tokens per task.
+OpenAI says its model finishes the job using fewer words (OPENAI SAYS). Its launch post: Astra is 5.5 points ahead of Claude Fable 5.2 on Agents' Last Exam at just 5% of the cost.
+Other OpenAI cost claims: legal about one-sixth the cost, Sol about one-fifth the cost (all OpenAI's figures).
+
+VERDICT
+Same price per token: yes. Cheaper on some tasks: maybe, OpenAI says so on its own test. 20 times cheaper overall: not really. Every company shows the numbers that make it look best.
+Follow @ausofts7 for more AI, fact-checked. Models, prices and scores can change: read the vendors' pages.

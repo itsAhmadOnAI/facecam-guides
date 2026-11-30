@@ -1,0 +1,8 @@
+TASKS GUIDE: GPT-6.2 vs Claude, the chart that hid 9 tasks (checked 2026-11-30)
+Sources: openai.com/index/introducing-gpt-6-2-astra-sol | deploymentsafety.openai.com/gpt-6-2-astra-sol | developers.openai.com/api/docs/pricing | platform.claude.com/docs/en/about-claude/pricing
+
+THE TEST: Agents' Last Exam is OpenAI's main test in its GPT-6.2 launch post. OpenAI says GPT-6.2 Astra is 5.5 points ahead of Claude Fable 5.2 (OPENAI SAYS). OpenAI's page prints the gap, not the absolute scores. (The video says "5.5%"; the page says points.)
+THE FOOTNOTE (confirmed): the small text under the chart says Claude Fable 5.2's leaderboard results exclude nine tasks that used a fallback model.
+OUR TAKE: the video does not say the results are fake. It says it is not a fair one-to-one fight.
+HOW TO READ ANY CHART (our checklist): read the small text; ask if the same tasks were counted for every model; ask who ran the test and made the chart; look for absolute scores, not only the gap.
+Follow @ausofts7 for more AI, fact-checked. Scores can change: read the vendors' pages.

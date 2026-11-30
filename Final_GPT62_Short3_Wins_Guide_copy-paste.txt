@@ -1,0 +1,7 @@
+WINS GUIDE: where GPT-6.2 beats Claude (checked 2026-11-30)
+Sources: openai.com/index/introducing-gpt-6-2-astra-sol | deploymentsafety.openai.com/gpt-6-2-astra-sol | developers.openai.com/api/docs/pricing | platform.claude.com/docs/en/about-claude/pricing
+
+WIN 1, LEGAL WORK (OPENAI SAYS): Astra "more than doubling" Claude Fable 5.2's pass rate on a legal test (Harvey LAB-AA), at about one-sixth of the cost. (The video says "score"; the page says pass rate.)
+WIN 2, 3D BLIND VOTE (OPENAI SAYS, as reported on OpenAI's page): on a test from Artificial Analysis, real people compared two results without knowing which AI made them. Astra 1,318 Elo, Claude Fable 5.2 1,271, Sol 1,259. Astra first, Claude second.
+OUR TAKE: a blind vote is hard to fake, but these numbers come from OpenAI's page. Check Artificial Analysis for the live leaderboard.
+Follow @ausofts7 for more AI, fact-checked. Scores can change: read the vendors' pages.
